@@ -1,0 +1,25 @@
+{
+  "name": "app",
+  "version": "1.0.50",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "bun run --watch src/index.ts",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "dependencies": {
+    "@elysiajs/jwt": "^1.4.2",
+    "drizzle-orm": "^0.45.2",
+    "elysia": "latest",
+    "postgres": "^3.4.9"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "bun-types": "latest",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^10.5.0",
+    "typescript-eslint": "^8.61.0"
+  },
+  "module": "src/index.js"
+}

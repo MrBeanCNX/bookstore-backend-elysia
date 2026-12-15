@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git branch *)",
+      "Bash(rm .claude/settings.json && git stash pop && git status --short)",
+      "Bash(git apply *)",
+      "Bash(bun install *)",
+      "Bash(bunx drizzle-kit *)",
+      "Skill(fewer-permission-prompts)",
+      "Skill(fewer-permission-prompts:*)",
+      "Bash(ls -la ~/.claude/projects/ 2>/dev/null | head -5; echo ---; ls ~/.claude/projects/ 2>/dev/null | wc -l)",
+      "Read(//c/Users/bean/.claude/projects/**)",
+      "Read(//dev/**)",
+      "Bash(xargs -I{} stat -c \"%Y {}\" {})",
+      "Bash(awk '{print $2}')",
+      "Read(//tmp/**)",
+      "Bash(jq --version)",
+      "Bash(cygpath -w /tmp/recent_transcripts.txt)",
+      "mcp__vuetify-mcp__get_vuetify0_component_guide",
+      "Bash(rm -f .tmp-scan-tools.ts /tmp/recent_transcripts.txt /tmp/all_tool_calls.jsonl *)",
+      "Read(//c/Users/bean/.claude/memory/**)"
+    ],
+    "additionalDirectories": [
+      "D:\\Training\\Tech\\BookstoreTraining\\boostore-backend\\.claude",
+      "\\tmp",
+      "C:\\Users\\bean\\.claude\\memory"
+    ]
+  }
+}
